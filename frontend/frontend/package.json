@@ -1,8 +1,31 @@
 {
-  "name": "frontend",
+  "name": "chess-academy-v5",
   "private": true,
-  "version": "0.0.0",
+  "version": "5.0.0",
   "type": "module",
+  "description": "GPL-free chess learning platform with custom minimax-based AI engine (NOT Stockfish). 100% MIT/BSD licensed for commercial use. Features 20 progressive levels, performance tracking, and educational analytics.",
+  "author": "Chess Academy V5 Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KumarAnandSingh/Chess-V5.git"
+  },
+  "keywords": [
+    "chess",
+    "learning-platform",
+    "minimax",
+    "chess-engine",
+    "GPL-free",
+    "MIT-license",
+    "educational",
+    "chess-ai",
+    "react",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=20.19.0",
+    "npm": ">=10.0.0"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
